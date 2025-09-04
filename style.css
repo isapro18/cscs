@@ -1,0 +1,52 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+form{
+
+   margin:0 auto;
+   margin: top 50px;
+   width: 600px;
+   background-color: lightgrey;
+}
+div form-group{
+    margin: 20px;
+    text-align:center;
+    padding-top: 12px;
+}
+div.form-group, label, div.form-group > input{
+    display: block;
+    margin-bottom: 12px;
+}
+input{
+    padding:6px 3px;
+    width: 90%;
+}
+
+
+    
+
+button{
+    display: block;
+    margin: 0 auto;
+    background-color: brown;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font: size 18px;
+    cursor: pointer;
+    transition: background-color 3s, color 3s, border 3s;
+
+}  
+button:hover {
+    background-color: black;
+    color: white;
+    border: 2px solid white;
+    transition: background-color 8s, color 8s, border 8s;
+    
+}    
+ <form action="">
+ 
+<div>
